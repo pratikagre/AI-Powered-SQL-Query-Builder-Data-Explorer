@@ -1,0 +1,27 @@
+# Python virtual environment and caches
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node dependencies and build outputs
+frontend/node_modules/
+frontend/dist/
+.eslintcache
+
+# Local databases and logs (they are auto-generated on server startup)
+data/*.db
+data/*.log
+*.log
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+.gemini/
+.agents/
+.env
